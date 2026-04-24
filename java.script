@@ -1,0 +1,83 @@
+// App.js
+// Dupla: João Silva e Maria Oliveira
+
+import React from "react";
+import { View, Text, Image, StyleSheet, ScrollView } from "react-native";
+
+export default function App() {
+  return (
+    <ScrollView contentContainerStyle={styles.container}>
+      {/* Foto */}
+      <Image
+        source={{ uri: "https://i.pravatar.cc/150?img=5" }}
+        style={styles.foto}
+      />
+
+      {/* Nome e profissão */}
+      <Text style={styles.nome}>João Silva</Text>
+      <Text style={styles.profissao}>Desenvolvedor Front-end</Text>
+
+      {/* Divisor */}
+      <View style={styles.divisor} />
+
+      {/* Contato */}
+      <Text style={styles.contato}>(11) 99999-9999</Text>
+      <Text style={styles.contato}>joao@email.com</Text>
+      <Text style={styles.contato}>São Paulo – SP</Text>
+
+      {/* Divisor */}
+      <View style={styles.divisor} />
+
+      {/* Sobre mim */}
+      <Text style={styles.sobreTitulo}>Sobre mim</Text>
+      <Text style={styles.sobreTexto}>
+        Sou apaixonado por tecnologia e desenvolvimento de aplicativos móveis.
+        Gosto de aprender coisas novas e compartilhar conhecimento com a equipe.
+      </Text>
+    </ScrollView>
+  );
+}
+
+const styles = StyleSheet.create({
+  container: {
+    flexGrow: 1,
+    alignItems: "center",
+    padding: 30,
+    backgroundColor: "#fefefe",
+  },
+  foto: {
+    width: 120,
+    height: 120,
+    borderRadius: 60,
+    marginBottom: 16,
+  },
+  nome: {
+    fontSize: 24,
+    fontWeight: "bold",
+  },
+  profissao: {
+    fontSize: 16,
+    color: "#666",
+    marginBottom: 16,
+  },
+  divisor: {
+    width: "80%",
+    height: 1,
+    backgroundColor: "#ddd",
+    marginVertical: 16,
+  },
+  contato: {
+    fontSize: 14,
+    marginBottom: 6,
+  },
+  sobreTitulo: {
+    fontSize: 18,
+    fontWeight: "bold",
+    marginBottom: 8,
+  },
+  sobreTexto: {
+    fontSize: 14,
+    textAlign: "center",
+    color: "#444",
+  },
+});
